@@ -1,60 +1,16 @@
-<P>코튼 100%</P>
-<P>록맨 X2</P>
-<P>라이덴 전설</P>
-<P>슈퍼 동키콩 2</P>
-<P>마루코는 아홉살 신나는 365일</P>
-<P>쿠니오군의 피구다 전원집합!</P>
-<P>타임트랙스</P>
-<P>도래미판타지</P>
-<P>구피와 맥스 해적섬 대모험</P>
-<P>드래곤퀘스트 3</P>
-<P>레밍즈</P>
-<P>록맨 X3</P>
-<P>포플 메일</P>
-<P>인디아나존스의 위대한 모험</P>
-<P>드래곤퀘스트 5</P>
-<P>쥬라기 공원</P>
-<P>슈퍼 동키콩 3</P>
-<P>미키의 매지컬 어드밴쳐</P>
-<P>슈퍼 와간랜드</P>
-<P>제리코 랠리 빅 런</P>
-<P>검용전설 야이바</P>
-<P>에어리언 3</P>
-<P>드래곤퀘스트 6</P>
-<P>초마계대전 도라봇짱</P>
-<P>슈퍼 동키콩</P>
-<P>록맨 7 숙명의 대결</P>
-<P>드래곤퀘스트 1&2</P>
-<P>록맨 X</P>
-<P>도라키의 A리그 사커</P>
-<P>하가네</P>
-<P>Maerchen Adventure Cotton 100%</P>
-<P>Rockman X2</P>
-<P>Raiden Densetsu</P>
-<P>Super Donkey Kong 2 - Dixie & Diddy</P>
-<P>Chibi Maruko-chan - Harikiri 365-nichi no Maki</P>
-<P>Kunio's Dodgeball Time, C'mon Guys!</P>
-<P>Time Trax</P>
-<P>Do-Re-Mi Fantasy - Milon no Dokidoki Daibouken</P>
-<P>Goofy to Max - Kaizoku-jima no Daibouken</P>
-<P>Dragon Quest III - Soshite Densetsu e...</P>
-<P>Lemmings</P>
-<P>Rockman X3</P>
-<P>Popful Mail</P>
-<P>Indiana Jones' Greatest Adventures</P>
-<P>Dragon Quest V - Tenkuu no Hanayome</P>
-<P>Jurassic Park</P>
-<P>Super Donkey Kong 3 - Nazo no Krems-tou</P>
-<P>Mickey no Magical Adventure</P>
-<P>Super Wagyan Land</P>
-<P>Jaleco Rally Big Run - The Supreme 4WD Challenge</P>
-<P>Kenyuu Densetsu Yaiba</P>
-<P>Alien 3</P>
-<P>Dragon Quest VI - Maboroshi no Daichi</P>
-<P>Chou Makai Taisen! Dorabocchan</P>
-<P>Super Donkey Kong</P>
-<P>Rockman 7 - Shukumei no Taiketsu!</P>
-<P>Dragon Quest I & II</P>
-<P>Rockman X</P>
-<P>Dolucky no A.League Soccer</P>
-<P>Hagane</P>
+<P>마리오 파티 어드밴스</P>
+<P>매지컬 봉신</P>
+<P>방가방가 햄토리 4 무지개색 대행진</P>
+<P>삐리리~ 불어봐! 재규어 뿅~하고 나오는! 안경군</P>
+<P>무적코털 보보보 오의 87.5 폭렬코털진권</P>
+<P>방가방가 햄토리 3 러브 러브 대모험 데츄</P>
+<P>록맨 에그제 6 파르저</P>
+<P>록맨 에그제 6 그레이거</P>
+<P>Mario Party Advance</P>
+<P>Magical Houshin</P>
+<P>Tottoko Hamutarou 4 - Nijiiro Daikoushin Dechu</P>
+<P>Pyuu to Fuku! Jaguar - Byoo to Deru! Megane-kun</P>
+<P>Boboboubo Boubobo - Ougi 87.5 Bakuretsu Hanage Shinken</P>
+<P>Tottoko Hamutarou 3 - Love Love Daibouken Dechu</P>
+<P>Mega Man Battle Network 6 - Cybeast Falzar</P>
+<P>Mega Man Battle Network 6 - Cybeast Gregar</P>
